@@ -1,0 +1,21 @@
+{
+  "id": "10e694a5-08d8-4725-a9a5-2016e98a48f6",
+  "importStreams": [
+    {
+      "id": "2fb6ff03-1027-4f4b-b5f8-8bf1cceeeecd",
+      "name": "proto-file",
+      "importerName": "ProtoFile",
+      "createMissingOperations": true,
+      "options": {
+        "files": [
+          "../src/main/proto/CompteService.proto"
+        ],
+        "importPaths": [],
+        "excludedFiles": []
+      }
+    }
+  ],
+  "authConfigs": [],
+  "certificates": [],
+  "proxies": []
+}

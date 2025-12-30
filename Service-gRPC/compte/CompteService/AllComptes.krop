@@ -1,0 +1,16 @@
+{
+  "details": {
+    "methodFqn": "compte.CompteService.AllComptes",
+    "mode": "grpc",
+    "disableServerCertificateValidation": true,
+    "disableCookies": true
+  },
+  "requests": [
+    {
+      "location": "AllComptes-request.json"
+    }
+  ],
+  "operationType": "unary",
+  "invokerName": "grpc",
+  "importStreamId": "2fb6ff03-1027-4f4b-b5f8-8bf1cceeeecd"
+}
